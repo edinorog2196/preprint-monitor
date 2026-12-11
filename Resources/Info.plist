@@ -20,6 +20,28 @@
 	<string>AppIcon</string>
 	<key>MonitorStorageName</key>
 	<string>Preprint Monitor</string>
+	<key>MonitorDefaultAppearance</key>
+	<dict>
+		<key>mode</key>
+		<string>Light</string>
+		<key>bodyFamily</key>
+		<string></string>
+		<key>headingFamily</key>
+		<string></string>
+		<key>textScale</key>
+		<real>1.15</real>
+		<key>accent</key>
+		<dict>
+			<key>red</key>
+			<real>1.0</real>
+			<key>green</key>
+			<real>0.2527923882</real>
+			<key>blue</key>
+			<real>1.0</real>
+		</dict>
+		<key>assessmentColors</key>
+		<true/>
+	</dict>
 	<key>LSMinimumSystemVersion</key>
 	<string>14.0</string>
 	<key>NSHighResolutionCapable</key>

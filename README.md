@@ -27,7 +27,7 @@ Example interest:
 | Strong phrases | `hyperspectral unmixing; spectral unmixing` |
 | Related phrases | `remote sensing; multispectral imaging` |
 
-Enable **This interest describes a method** for transferable techniques you want to follow across subjects. Open **Settings → Appearance** to choose a theme, fonts, text size, and accent color.
+Enable **This interest describes a method** for transferable techniques you want to follow across subjects. The app starts in Light mode with 115% text size and a magenta accent. Open **Settings → Appearance** to choose a theme, fonts, text size, and accent color.
 
 ### Research projects and citation checks
 

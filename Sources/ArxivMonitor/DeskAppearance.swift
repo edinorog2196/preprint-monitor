@@ -47,7 +47,7 @@ struct Desk {
     }
 
     static func defaultAccent(dark: Bool) -> AppearanceColor {
-        AppearanceColor(dark ? 0x9aca9f : 0x42664e)
+        MonitorEdition.defaultAccent ?? AppearanceColor(dark ? 0x9aca9f : 0x42664e)
     }
 
     var canvas: Color { color(0xf6f5ee, 0x202520) }

@@ -11,7 +11,10 @@ struct MonitorApp: App {
 
     private var appearance: Binding<AppearancePreferences> {
         Binding(
-            get: { (try? JSONDecoder().decode(AppearancePreferences.self, from: savedAppearance)) ?? .init() },
+            get: {
+                (try? JSONDecoder().decode(AppearancePreferences.self, from: savedAppearance))
+                    ?? MonitorEdition.defaultAppearance
+            },
             set: { updated in
                 if let data = try? JSONEncoder().encode(updated) { savedAppearance = data }
             }
